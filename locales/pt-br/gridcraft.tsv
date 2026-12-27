@@ -11,31 +11,6 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-# Quick Analysis (gridcraft#795)
-	Quick Analysis (Ctrl+Q)	Análise rápida (Ctrl+Q)
-	Formatting	Formatação
-	Charts	Gráficos
-	Totals	Totais
-	Color Scale	Escala de cor
-	Icon Set	Conjunto de ícones
-	Greater Than…	Maior que…
-	Clear Rules	Limpar regras
-	Bar	Barras
-	% Total	% do total
-	Running Total	Total acumulado
-	By Column	Por coluna
-	By Row	Por linha
-	Column	Coluna
-	Win/Loss	Ganho/perda
-	Green Data Bars	Barras de dados verdes
-	Blue-White-Red Scale	Escala azul-branco-vermelho
-	White-Green Scale	Escala branco-verde
-	Duplicate Values	Valores duplicados
-	Clustered Column	Colunas agrupadas
-	Pie	Pizza
-	Recommended Charts	Gráficos recomendados
-	Scatter	Dispersão
-
 # VBA integration: migrated from the community GridCraft workbench, AI-assisted; native review pending.
 	Saved editor session available	Sessão salva do editor disponível
 	Recover editor session	Recuperar sessão do editor
@@ -178,3 +153,28 @@
 	Paste the text form definition and its VBA code.	Cole a definição textual do formulário e seu código VBA.
 	Run macro	Executar macro
 	Form import diagnostics	Diagnóstico de importação de formulários
+
+# Quick Analysis (gridcraft#795)
+	Quick Analysis (Ctrl+Q)	Análise rápida (Ctrl+Q)
+	Formatting	Formatação
+	Charts	Gráficos
+	Totals	Totais
+	Color Scale	Escala de cor
+	Icon Set	Conjunto de ícones
+	Greater Than…	Maior que…
+	Clear Rules	Limpar regras
+	Bar	Barras
+	% Total	% do total
+	Running Total	Total acumulado
+	By Column	Por coluna
+	By Row	Por linha
+	Column	Coluna
+	Win/Loss	Ganho/perda
+	Green Data Bars	Barras de dados verdes
+	Blue-White-Red Scale	Escala azul-branco-vermelho
+	White-Green Scale	Escala branco-verde
+	Duplicate Values	Valores duplicados
+	Clustered Column	Colunas agrupadas
+	Pie	Pizza
+	Recommended Charts	Gráficos recomendados
+	Scatter	Dispersão
